@@ -1,0 +1,264 @@
+{
+ "version": 1,
+ "vertexStride": 32,
+ "vertexCount": 77555,
+ "indexCount": 400602,
+ "indexType": "uint32",
+ "leatherTile": 3.4,
+ "leatherZ": -0.3,
+ "dialRadius": 1.0,
+ "caseRadius": 1.38,
+ "handRestDirection": [
+  0,
+  1,
+  0
+ ],
+ "handLengths": {
+  "HourHand": 0.5,
+  "MinuteHand": 0.86,
+  "SecondHand": 0.64
+ },
+ "parts": [
+  {
+   "name": "Background",
+   "material": 4,
+   "materialName": "leather",
+   "vertexOffset": 0,
+   "vertexCount": 4,
+   "indexOffset": 0,
+   "indexCount": 6,
+   "animation": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Dial",
+   "material": 1,
+   "materialName": "dial",
+   "vertexOffset": 4,
+   "vertexCount": 770,
+   "indexOffset": 6,
+   "indexCount": 2304,
+   "animation": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "OuterRing",
+   "material": 1,
+   "materialName": "dial",
+   "vertexOffset": 774,
+   "vertexCount": 1536,
+   "indexOffset": 2310,
+   "indexCount": 4608,
+   "animation": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "MinuteTrack",
+   "material": 2,
+   "materialName": "ink",
+   "vertexOffset": 2310,
+   "vertexCount": 1440,
+   "indexOffset": 6918,
+   "indexCount": 2160,
+   "animation": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Numerals",
+   "material": 0,
+   "materialName": "steel",
+   "vertexOffset": 3750,
+   "vertexCount": 16402,
+   "indexOffset": 9078,
+   "indexCount": 97500,
+   "animation": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "NumeralLume",
+   "material": 5,
+   "materialName": "lume",
+   "vertexOffset": 20152,
+   "vertexCount": 16300,
+   "indexOffset": 106578,
+   "indexCount": 97500,
+   "animation": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "DialPrint",
+   "material": 2,
+   "materialName": "ink",
+   "vertexOffset": 36452,
+   "vertexCount": 23936,
+   "indexOffset": 204078,
+   "indexCount": 111084,
+   "animation": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "HourMarkers",
+   "material": 0,
+   "materialName": "steel",
+   "vertexOffset": 60388,
+   "vertexCount": 1334,
+   "indexOffset": 315162,
+   "indexCount": 7872,
+   "animation": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "HourMarkerLume",
+   "material": 5,
+   "materialName": "lume",
+   "vertexOffset": 61722,
+   "vertexCount": 1367,
+   "indexOffset": 323034,
+   "indexCount": 7872,
+   "animation": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "HourHand",
+   "material": 0,
+   "materialName": "steel",
+   "vertexOffset": 63089,
+   "vertexCount": 6790,
+   "indexOffset": 330906,
+   "indexCount": 33072,
+   "animation": "hour",
+   "pivot": [
+    0.0,
+    0.0,
+    0.04
+   ]
+  },
+  {
+   "name": "HourHandLume",
+   "material": 5,
+   "materialName": "lume",
+   "vertexOffset": 69879,
+   "vertexCount": 166,
+   "indexOffset": 363978,
+   "indexCount": 672,
+   "animation": "hour",
+   "pivot": [
+    0.0,
+    0.0,
+    0.04
+   ]
+  },
+  {
+   "name": "MinuteHand",
+   "material": 0,
+   "materialName": "steel",
+   "vertexOffset": 70045,
+   "vertexCount": 478,
+   "indexOffset": 364650,
+   "indexCount": 2028,
+   "animation": "minute",
+   "pivot": [
+    0.0,
+    0.0,
+    0.075
+   ]
+  },
+  {
+   "name": "MinuteHandLume",
+   "material": 5,
+   "materialName": "lume",
+   "vertexOffset": 70523,
+   "vertexCount": 262,
+   "indexOffset": 366678,
+   "indexCount": 1128,
+   "animation": "minute",
+   "pivot": [
+    0.0,
+    0.0,
+    0.075
+   ]
+  },
+  {
+   "name": "SecondHand",
+   "material": 0,
+   "materialName": "steel",
+   "vertexOffset": 70785,
+   "vertexCount": 5232,
+   "indexOffset": 367806,
+   "indexCount": 25800,
+   "animation": "second",
+   "pivot": [
+    0.0,
+    0.0,
+    0.11
+   ]
+  },
+  {
+   "name": "SecondHandLume",
+   "material": 5,
+   "materialName": "lume",
+   "vertexOffset": 76017,
+   "vertexCount": 1152,
+   "indexOffset": 393606,
+   "indexCount": 5460,
+   "animation": "second",
+   "pivot": [
+    0.0,
+    0.0,
+    0.11
+   ]
+  },
+  {
+   "name": "CenterPin",
+   "material": 0,
+   "materialName": "steel",
+   "vertexOffset": 77169,
+   "vertexCount": 386,
+   "indexOffset": 399066,
+   "indexCount": 1536,
+   "animation": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "indexByteOffset": 2481760
+}
