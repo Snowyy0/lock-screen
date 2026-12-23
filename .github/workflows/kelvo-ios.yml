@@ -1,0 +1,10 @@
+# Builds the iPhone and iPad app on a GitHub-hosted Mac. No Apple account needed for this simulator build.
+name: Kelvo Clock iOS build
+on: { workflow_dispatch: {}, push: { paths: ["KelvoClock/ios/**", "KelvoClock/assets/**", ".github/workflows/kelvo-ios.yml"] } }
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen && cd KelvoClock/ios && xcodegen
+      - run: cd KelvoClock/ios && xcodebuild -project KelvoClock.xcodeproj -scheme KelvoClock -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
