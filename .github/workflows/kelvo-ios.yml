@@ -7,4 +7,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: brew install xcodegen && cd KelvoClock/ios && xcodegen
-      - run: cd KelvoClock/ios && xcodebuild -project KelvoClock.xcodeproj -scheme KelvoClock -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+      - name: Build for the simulator
+        run: |
+          cd KelvoClock/ios
+          set -o pipefail
+          xcodebuild -version
+          xcodebuild -project KelvoClock.xcodeproj -scheme KelvoClock -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build.log || {
+            # show compiler errors on the run page itself
+            grep -E "error:" build.log | sort -u | head -9 | sed "s#$PWD/##g; s/^/::error::/"
+            exit 1
+          }
