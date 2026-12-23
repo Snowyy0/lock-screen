@@ -7,7 +7,7 @@ A full-screen analog clock for Windows (screen saver) and iPhone/iPad (app and w
 | `art/` | `generate_faces.py` models every part as a height map from measured geometry, lights it from straight above and writes the layers. `compare.py` puts the result beside the reference images. |
 | `assets/` | Generated layers and `faces.json`, shared by both apps |
 | `windows/` | WPF app. `python build.py` writes `dist/KelvoClock.exe`, using the compiler built into Windows |
-| `ios/` | SwiftUI app and widgets. **Never compiled so far**: it needs a Mac with Xcode 26 or later |
+| `ios/` | SwiftUI app and widgets. Compiles for the simulator on GitHub (first on 2026-12-23), not yet run on a device or simulator. Building it needs a Mac with Xcode |
 
 **Change the name or dial text:** edit the constants at the top of `art/generate_faces.py`, then run it, `windows/build.py` and `ios/make_assets.py`.
 
